@@ -2,7 +2,7 @@ Welcome to the Hub wiki!
 
 Содержание.
 
-1. [text](url) 
+1. Перечитать
 
 2. Надо сделать
 
